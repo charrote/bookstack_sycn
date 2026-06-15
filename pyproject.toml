@@ -1,0 +1,12 @@
+[project]
+name = "bookstack-sync"
+version = "1.0.0"
+description = "BookStack API 数据同步模块 - 拉取内容并切分为向量化片段"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.28",
+    "beautifulsoup4>=4.11",
+]
+
+[project.scripts]
+bookstack-sync = "bookstack_sync.cli:main"

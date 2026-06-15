@@ -1,0 +1,11 @@
+[bookstack]
+base_url = "https://bookstack.example.com"
+token_id = "your-api-token-id"
+token_secret = "your-api-token-secret"
+
+[sync]
+mode = "incremental"
+output_dir = "./output"
+chunk_size = 512
+chunk_overlap = 64
+state_file = "./sync_state.json"
